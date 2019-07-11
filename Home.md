@@ -33,8 +33,8 @@ var socialMeta = require('./src/includes/shortcodes/social-meta')
 /**
  * Eleventy’s configuration module.
  * @module .eleventy
- * @param {Object} eleventyConfig - 11ty’s config argument.
- * @return {object} {} - 11ty’s optional Config object.
+ * @param {Object} eleventyConfig 11ty’s config argument.
+ * @returns {Object} 11ty’s optional Config object.
  * @see {@link https://www.11ty.io/docs/config/ 11ty docs}
  */
 module.exports = function (eleventyConfig) {
