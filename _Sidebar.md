@@ -1,0 +1,58 @@
+1. [Welcome](https://github.com/pghnaz/caimhoff/wiki/)
+1. Setup
+1. Coding Standards
+    * [HTML](https://github.com/pghnaz/pghnaz.org/wiki/Coding-Standards%E2%80%94HTML) (in `/pghnaz.org/wiki`)
+    * [CSS](https://github.com/pghnaz/pghnaz.org/wiki/Coding-Standards%E2%80%94CSS) (in `/pghnaz.org/wiki`)
+    * [JavaScript](https://github.com/pghnaz/pghnaz.org/wiki/Coding-Standards%E2%80%94JavaScript) (in `/pghnaz.org/wiki`)
+1. Color Scheme
+1. Style Guide
+1. Layouts
+    * `404.11ty.js`
+    * `base.11ty.js`
+    * `calendar.11ty.js`
+    * `contact.11ty.js`
+    * `content.11ty.js`
+    * `collection.11ty.js`
+    * `eventList.11ty.js`
+    * `map.11ty.js`
+    * `search.11ty.js`
+1. Filters
+    * `fileToString()`
+    * `minifyCSS()`
+    * `minifyHTML()`
+1. Shortcodes
+    * Site Information
+      * `affiliateLogo()`
+      * `copyrightNotice()`
+      * `favicons()`
+      * `rootDomainLogo()`
+      * `siteLogo()`
+      * `siteTagline()`
+    * Document metadata
+      * `descriptionMeta()`
+      * `contentDate()`
+      * `contentTitle()`
+      * `externalCSS()`
+      * `headTag()`
+      * `inlineCSS()`
+      * `socialMeta()`
+      * `titleTag()`
+    * Navigation
+      * `menu()`
+      * `socialLinks()`
+    * Headers
+      * `contentHeader()`
+      * `siteHeader()`
+    * Footers
+      * `contentFooter()`
+      * `siteFooter()`
+    * Call to Action
+      * `callToAction()`
+      * `editOnGitHub()`
+      * `subscribeToNewsletter()`
+1. Client-Side JavaScript
+    * `search.js`
+1. Other static assets
+    * Badges
+    * Branding
+    * Fonts 
