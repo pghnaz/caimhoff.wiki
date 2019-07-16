@@ -17,7 +17,7 @@
     * `map.11ty.js`
     * `search.11ty.js`
 1. Filters
-    * `fileToString()`
+    * [`fileToString()`](https://github.com/pghnaz/caimhoff/wiki/fileToString)
     * `minifyCSS()`
     * `minifyHTML()`
 1. Shortcodes
