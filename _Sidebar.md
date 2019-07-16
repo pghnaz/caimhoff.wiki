@@ -18,7 +18,7 @@
     * `search.11ty.js`
 1. Filters
     * [`fileToString()`](https://github.com/pghnaz/caimhoff/wiki/fileToString)
-    * `minifyCSS()`
+    * [`minifyCSS()`](https://github.com/pghnaz/caimhoff/wiki/minifyCSS)
     * `minifyHTML()`
 1. Shortcodes
     * Site Information
