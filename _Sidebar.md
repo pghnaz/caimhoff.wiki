@@ -36,7 +36,7 @@
       * `headTag()`
       * `inlineCSS()`
       * `socialMeta()`
-      * `titleTag()`
+      * [`titleTag()`](https://github.com/pghnaz/caimhoff/wiki/titleTag)
     * Navigation
       * `menu()`
       * `socialLinks()`
