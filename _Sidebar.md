@@ -27,7 +27,7 @@
       * `favicons()`
       * `rootDomainLogo()`
       * `siteLogo()`
-      * `siteTagline()`
+      * [`siteTagline()`](https://github.com/pghnaz/caimhoff/wiki/siteTagline)
     * Document metadata
       * `descriptionMeta()`
       * `contentDate()`
