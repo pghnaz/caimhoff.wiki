@@ -33,7 +33,7 @@
       * `contentDate()`
       * `contentTitle()`
       * `externalCSS()`
-      * `headTag()`
+      * [`headTag()`](https://github.com/pghnaz/caimhoff/wiki/headTag)
       * `inlineCSS()`
       * `socialMeta()`
       * [`titleTag()`](https://github.com/pghnaz/caimhoff/wiki/titleTag)
