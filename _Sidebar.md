@@ -1,5 +1,5 @@
 1. [Welcome](https://github.com/pghnaz/caimhoff/wiki/)
-1. Setup
+1. [Setup](https://github.com/pghnaz/caimhoff/wiki/setup)
 1. Coding Standards
     * [HTML](https://github.com/pghnaz/pghnaz.org/wiki/Coding-Standards%E2%80%94HTML) (in `/pghnaz.org/wiki`)
     * [CSS](https://github.com/pghnaz/pghnaz.org/wiki/Coding-Standards%E2%80%94CSS) (in `/pghnaz.org/wiki`)
