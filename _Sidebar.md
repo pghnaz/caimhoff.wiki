@@ -19,7 +19,7 @@
 1. Filters
     * [`fileToString()`](https://github.com/pghnaz/caimhoff/wiki/fileToString)
     * [`minifyCSS()`](https://github.com/pghnaz/caimhoff/wiki/minifyCSS)
-    * `minifyHTML()`
+    * [`minifyHTML()`](https://github.com/pghnaz/caimhoff/wiki/minifyHTML)
 1. Shortcodes
     * Site Information
       * `affiliateLogo()`
