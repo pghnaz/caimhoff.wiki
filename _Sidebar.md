@@ -35,7 +35,7 @@
       * `externalCSS()`
       * [`headTag()`](https://github.com/pghnaz/caimhoff/wiki/headTag)
       * `inlineCSS()`
-      * `socialMeta()`
+      * [`socialMeta()`](https://github.com/pghnaz/caimhoff/wiki/socialMeta)
       * [`titleTag()`](https://github.com/pghnaz/caimhoff/wiki/titleTag)
     * Navigation
       * `menu()`
