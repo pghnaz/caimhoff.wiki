@@ -17,11 +17,11 @@
     * `map.11ty.js`
     * `search.11ty.js`
 1. Filters
-    * arrayFromObject()
+    * [`arrayFromObject()`](https://github.com/pghnaz/caimhoff/wiki/arrayFromObject)
     * [`fileToString()`](https://github.com/pghnaz/caimhoff/wiki/fileToString)
     * [`minifyCSS()`](https://github.com/pghnaz/caimhoff/wiki/minifyCSS)
     * [`minifyHTML()`](https://github.com/pghnaz/caimhoff/wiki/minifyHTML)
-    * minifyJS()
+    * [`minifyJS()`](https://github.com/pghnaz/caimhoff/wiki/minifyJS)
 1. Shortcodes
     * Site Information
       * `affiliateLogo()`
