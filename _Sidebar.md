@@ -26,7 +26,7 @@
     * Site Information
       * `affiliateLogo()`
       * `copyrightNotice()`
-      * `favicons()`
+      * [`favicon()`](https://github.com/pghnaz/caimhoff/wiki/favicon)
       * `rootDomainLogo()`
       * `siteLogo()`
       * [`siteTagline()`](https://github.com/pghnaz/caimhoff/wiki/siteTagline)
