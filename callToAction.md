@@ -16,7 +16,7 @@ To use `callToAction()` as a universal shortcode in 11ty, include the following 
 ```js
 // .eleventy.js
 
-// Require the titleTag module
+// Require the callToAction module
 var callToAction = require('ELEVENTY_INPUT_DIR/shortcodes/call-to-action') // e.g. './src/includes/shortcodes/call-to-action'
 
 module.exports = function (eleventyConfig) {
@@ -38,10 +38,10 @@ module.exports = function (data) {
     <!DOCTYPE html>
     <html>
       <head>
-        ${this.callToAction(data)}
+        …
       </head>
       <body>
-      …
+        ${this.callToAction(data)}
       </body>
   </html>
   `
