@@ -49,7 +49,7 @@
       * `contentFooter()`
       * `siteFooter()`
     * Call to Action
-      * `callToAction()`
+      * [`callToAction()`](https://github.com/pghnaz/caimhoff/wiki/callToAction)
       * `editOnGitHub()`
       * `subscribeToNewsletter()`
 1. Client-Side JavaScript
