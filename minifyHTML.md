@@ -6,27 +6,8 @@ For simplicity, code resides in `filters/minify-html.js` where there is more tec
 
 # Use 
 
-To use `minifyHTML()` in 11ty, include the following in your `.eleventy.js` configuration file. It will automatically minify your HTML output files.
+To use `minifyHTML()` in 11ty, make sure you install Juriy Zaytsev’s [`html-minifier`](https://github.com/kangax/html-minifier) module:
 
-1. Install the `html-minifier` module used by `minifyHTML()`
-
-    ```cli
-    ~$ npm install --save-dev html-minifier
-    ```
-
-1. Require the `minifyHTML` module
-1. Pass 11ty’s `config` argument to `minifyHTML()`
-
-```js
-// .eleventy.js
-
-// Require the fileToString module
-var minifyHTML = require('ELEVENTY_INPUT_DIR/filters/minify-html') // e.g. './src/includes/filters/minify-html'
-
-module.exports = function (eleventyConfig) {
-  
-  // Pass 11ty’s config argument
-  minifyHTML(eleventyConfig)
-
-}
+```cli
+~$ npm install --save-dev html-minifier
 ```
