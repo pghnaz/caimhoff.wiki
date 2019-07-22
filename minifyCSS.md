@@ -1,10 +1,16 @@
 # Summary
 
-The `minifyCSS()` filter uses `fileToString()` and Jakub Pawlowicz’s clean-css module to optimize and load a CSS file inline.
+The `minifyCSS()` filter optimizes and loads a CSS file inline.
 
 Code resides in `filters/minify-css.js` where there is more technical inline documentation.
 
 # Use 
+
+To use `minifyCSS()`, make sure you install Jakub Pawlowicz’s [`clean-css`](https://github.com/jakubpawlowicz/clean-css) module.
+
+```cli
+~$ npm install --save-dev clean-css
+```
 
 Call `this.minifyCSS()` wherever you can load an inline stylesheet.
 
