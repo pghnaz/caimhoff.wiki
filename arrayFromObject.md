@@ -6,26 +6,7 @@ Code resides in `filters/array-from-object.js` where there is more technical inl
 
 # Use 
 
-To use `arrayFromObject()` as a universal filter in 11ty, include the following in your `.eleventy.js` configuration file.
-
-1. Require the `arrayFromObject` module
-2. Pass 11ty’s `config` argument 
-
-```js
-// .eleventy.js
-
-// Require the arrayFromObject module
-var fileToString = require('ELEVENTY_INPUT_DIR/filters/array-from-object') // e.g. './src/includes/filters/array-from-object'
-
-module.exports = function (eleventyConfig) {
-  
-  // Pass 11ty’s config argument
-  arrayFromObject(eleventyConfig)
-
-}
-```
-
-Then pass `${this.arrayFromObject(Array)` wherever you can access an object.
+To use `arrayFromObject()` as a universal filter in 11ty, pass `${this.arrayFromObject(Array)` wherever you can access an object.
 
 ```js
 // layout.11ty.js
