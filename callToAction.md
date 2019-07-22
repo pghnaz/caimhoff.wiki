@@ -8,26 +8,7 @@ Code resides in `shortcodes/call-to-action.js` where there is more technical inl
 
 # Use 
 
-To use `callToAction()` as a universal shortcode in 11ty, include the following in your `.eleventy.js` configuration file.
-
-1. Require the `callToAction` module
-1. Pass 11ty’s `config` argument to `callToAction()`
-
-```js
-// .eleventy.js
-
-// Require the callToAction module
-var callToAction = require('ELEVENTY_INPUT_DIR/shortcodes/call-to-action') // e.g. './src/includes/shortcodes/call-to-action'
-
-module.exports = function (eleventyConfig) {
-  
-  // Pass 11ty’s config argument
-  callToAction(eleventyConfig)
-
-}
-```
-
-Then in a template, you can call `this.callToAction()` wherever you can a string.
+Call `this.callToAction()` wherever you can a string.
 
 _Make sure to pass the `data` object as a parameter._
 
