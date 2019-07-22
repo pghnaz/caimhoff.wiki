@@ -6,20 +6,4 @@ Code resides in `filters/file-to-string.js` where there is more technical inline
 
 # Use 
 
-To use `fileToString()` as a universal filter in 11ty, include the following in your `.eleventy.js` configuration file.
-
-1. Require the `fileToString` module
-2. Pass 11ty’s `config` argument 
-
-```js
-// .eleventy.js
-
-// Require the fileToString module
-var fileToString = require('ELEVENTY_INPUT_DIR/filters/file-to-string') // e.g. './src/includes/filters/file-to-string'
-
-module.exports = function (eleventyConfig) {
-  
-  // Pass 11ty’s config argument
-  fileToString(eleventyConfig)
-
-}
+Call `fileToString()` as a universal filter in 11ty, inside a template, shortcode, or even another filter—anywhere you need to input a file’s contents as a string.
