@@ -6,7 +6,7 @@ Code resides in `filters/array-from-object.js` where there is more technical inl
 
 # Use 
 
-To use `arrayFromObject()` as a universal filter in 11ty, pass `${this.arrayFromObject(Array)` wherever you can access an object.
+In a template, call `${this.arrayFromObject(Array)}` wherever you can access an object.
 
 ```js
 // layout.11ty.js
