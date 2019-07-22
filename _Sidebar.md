@@ -50,7 +50,7 @@
       * `siteFooter()`
     * Call to Action
       * [`callToAction()`](https://github.com/pghnaz/caimhoff/wiki/callToAction)
-      * [`editOnGitHub()`](https://github.com/pghnaz/caimhoff/wiki/editThisPage)
+      * [`editThisPage()`](https://github.com/pghnaz/caimhoff/wiki/editThisPage)
       * `subscribeToNewsletter()`
 1. Client-Side JavaScript
     * `search.js`
