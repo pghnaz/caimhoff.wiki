@@ -6,34 +6,7 @@ Code resides in `filters/minify-css.js` where there is more technical inline doc
 
 # Use 
 
-To use `minifyCSS()` as a universal filter in 11ty, include the following in your `.eleventy.js` configuration file.
-
-1. Install the `clean-css` module used by `minifyCSS()`
-
-    ```cli
-    ~$ npm install --save-dev clean-css
-    ``` 
-
-1. Require the `minifyCSS` module (and `fileToString` if you don’t have another way to stringify the contents of a CSS file)
-1. Pass 11ty’s `config` argument to `minifyCSS()`
-
-```js
-// .eleventy.js
-
-// Require the fileToString module
-var fileToString = require('ELEVENTY_INPUT_DIR/filters/file-to-string') // e.g. './src/includes/filters/file-to-string'
-var minifyCSS = require('ELEVENTY_INPUT_DIR/filters/minify-css')
-
-module.exports = function (eleventyConfig) {
-  
-  // Pass 11ty’s config argument
-  fileToString(eleventyConfig)
-  minifyCSS(eleventyConfig)
-
-}
-```
-
-Then in a template, you can call `this.minifyCSS()` wherever you can load an inline stylesheet.
+Call `this.minifyCSS()` wherever you can load an inline stylesheet.
 
 ```js
 // layout.11ty.js
